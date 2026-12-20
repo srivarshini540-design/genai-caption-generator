@@ -1,23 +1,30 @@
-# GenAI Social Media Caption Generator 🤖
+# ContentForge – AI-Powered Content Generator
 
-A Python-based Generative AI application that creates three creative social media captions based on a user-provided topic and selected writing tone.
+## About the Project
+
+ContentForge is a Python-based AI content generation application that uses the Groq API to generate engaging social media content.
+
+It allows users to create captions, tweets, and blog outlines based on their topics and preferred tone.
+
+The application also supports content history, regeneration, and JSON-based data storage.
 
 ## Features
 
-- Generates exactly 3 social media captions per request.
-- Supports three tones: Professional, Funny, and Casual.
-- Accepts user-provided topics.
-- Allows repeated caption generation without restarting the application.
-- Validates user input.
-- Handles API errors gracefully.
-- Uses environment variables to protect API credentials.
+- **Caption Generation:** Generate captions with professional, funny, or casual tones.
+- **Tweet Generation:** Generate short and engaging tweets using few-shot prompting.
+- **Blog Outline Generation:** Create blog titles and structured outlines with section descriptions.
+- **Few-Shot Prompting:** Use example-based prompting to improve output consistency.
+- **Content History:** View previously generated content.
+- **Regenerate Content:** Modify and regenerate the previous request.
+- **JSON Storage:** Save and load content history using `history.json`.
+- **Hashtag Generation:** Generate relevant hashtags for captions and tweets.
 
 ## Technologies Used
 
 - Python
 - Groq API
-- Large Language Model (LLM): `openai/gpt-oss-120b`
-- Groq Python SDK
+- GPT-OSS-120B model
+- JSON
 - python-dotenv
 
 ## Project Structure
@@ -26,13 +33,16 @@ A Python-based Generative AI application that creates three creative social medi
 genai-caption-generator/
 │
 ├── main.py
+├── prompts.py
+├── history.py
+├── history.json
 ├── .env
 ├── .gitignore
-├── README.md
-└── .venv/
+├── requirements.txt
+└── README.md
 ```
 
-## Setup Instructions
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -47,27 +57,27 @@ cd genai-caption-generator
 py -m venv .venv
 ```
 
-### 3. Activate the virtual environment (Windows PowerShell)
+### 3. Activate the environment (Windows)
 
 ```powershell
-.\.venv\Scripts\Activate.ps1
+.venv\Scripts\Activate.ps1
 ```
 
 ### 4. Install dependencies
 
 ```bash
-pip install groq python-dotenv
+pip install -r requirements.txt
 ```
 
 ### 5. Configure the API key
 
-Create a `.env` file in the project root:
+Create a `.env` file in the project directory:
 
 ```text
-GROQ_API_KEY=your_groq_api_key_here
+GROQ_API_KEY=your_groq_api_key
 ```
 
-Replace the placeholder with your own Groq API key.
+Never upload your actual API key to GitHub.
 
 ### 6. Run the application
 
@@ -75,35 +85,26 @@ Replace the placeholder with your own Groq API key.
 py main.py
 ```
 
-## How to Use
+## Application Menu
 
-1. Enter a topic.
-2. Select a tone: `professional`, `funny`, or `casual`.
-3. Receive three AI-generated captions.
-4. Enter another topic to generate more captions.
-5. Type `quit` to exit.
+1. Caption
+2. Tweet
+3. Blog Outline
+4. View History
+5. Regenerate Last Content
+6. Quit
 
-## Example
+## Learning Outcomes
 
-**Topic:** My first robotics project
+Through this project, I explored:
 
-**Tone:** Professional
-
-The application generates three short captions tailored to the selected topic and tone.
-
-## Security
-
-API credentials are stored in a local `.env` file. The `.env` file and virtual environment are excluded from version control through `.gitignore`.
-
-**Never upload your API key to GitHub.**
-
-## Future Improvements
-
-- Add more caption tones and languages.
-- Support different social media platforms.
-- Add a graphical user interface.
-- Allow users to save their favourite captions.
+- Python functions, classes, and modules.
+- Generative AI and prompt engineering.
+- Few-shot prompting.
+- API integration with Groq.
+- JSON-based data persistence.
+- Building an interactive command-line application.
 
 ## Author
 
-Developed as a Generative AI internship project.
+Developed as part of a Generative AI Internship – Week 2.
