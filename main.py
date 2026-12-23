@@ -4,6 +4,7 @@ from dotenv import load_dotenv
 from groq import Groq
 from history import ContentHistory
 import prompts
+import content_calendar
 
 # Load API key
 load_dotenv()
@@ -52,18 +53,19 @@ print("          CONTENTFORGE")
 print("====================================")
 
 while True:
-
     print("\n1. Caption")
     print("2. Tweet")
     print("3. Blog Outline")
     print("4. View History")
     print("5. Regenerate Last Content")
-    print("6. Quit")
+    print("6. Generate Weekly Calendar")
+    print("7. View Calendar")
+    print("8. Quit")
 
     choice = input("\nChoose an option: ").strip()
 
     # Quit
-    if choice == "6":
+    if choice == "8":
         content_history.save_history()
         print("Thank you for using ContentForge!")
         break
@@ -102,9 +104,53 @@ while True:
             )
 
         continue
+    
+    # Generate Weekly Calendar
+    if choice == "6":
+
+        days = [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+        ]
+
+        print("\nEnter 7 topics separated by commas.")
+
+        topic_input = input("Topics: ").strip()
+
+        topics = [
+            topic.strip()
+            for topic in topic_input.split(",")
+            if topic.strip()
+        ]
+
+        if len(topics) != 7:
+            print("Please enter exactly 7 topics.")
+            continue
+
+        try:
+            calendar = content_calendar.generate_calendar(
+                client, topics, days
+            )
+
+            content_calendar.save_calendar(calendar)
+
+        except Exception as e:
+            print("Calendar generation failed:", e)
+
+        continue
+
+    # View Weekly Calendar
+    if choice == "7":
+        content_calendar.view_calendar()
+        continue
 
     # Validate choice
-    if choice not in ["1", "2", "3"]:
+    if choice not in ["1", "2", "3","6","7"]:
         print("Invalid choice. Try again.")
         continue
 

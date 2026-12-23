@@ -70,3 +70,49 @@ def blog_outline(topic):
 
     Use a clear numbered format.
     """
+
+# 4. Weekly Calendar Prompt
+def calendar_prompt(topics, days):
+
+    return f"""
+    You are ContentForge, an expert social media content planner.
+
+    Create a weekly social media content calendar.
+
+    Topics: {topics}
+    Days: {days}
+
+    Generate exactly one content item for each day.
+
+    Each item must contain these five fields:
+    - day
+    - type
+    - topic
+    - text
+    - hashtags
+
+    Follow this exact JSON structure:
+
+    [
+        {{
+            "day": "Monday",
+            "type": "caption",
+            "topic": "Robotics",
+            "text": "Robots are transforming our future!",
+            "hashtags": ["#Robotics", "#AI", "#Technology"]
+        }}
+    ]
+
+    Important rules:
+    1. Respond with only valid JSON.
+    2. Return a JSON array containing all requested days.
+    3. Do not include markdown code fences.
+    4. Do not include explanations outside the JSON.
+    5. Every item must contain all five required fields.
+    6. Hashtags must be a list of strings.
+    7. Use the given topics in the same order.
+    8. Generate engaging and original content.
+
+    Return only the JSON array.
+    """
+

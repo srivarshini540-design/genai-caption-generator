@@ -1,0 +1,79 @@
+[
+    {
+        "day": "Monday",
+        "type": "caption",
+        "topic": "Robotics",
+        "text": "From assembly lines to home assistants, robots are redefining how we live and work. 🤖✨",
+        "hashtags": [
+            "#Robotics",
+            "#TechInnovation",
+            "#Future"
+        ]
+    },
+    {
+        "day": "Tuesday",
+        "type": "video",
+        "topic": "Artificial Intelligence",
+        "text": "Watch our 60‑second explainer on how AI is powering personalized medicine and smarter cities. 🌐🧠",
+        "hashtags": [
+            "#AI",
+            "#ArtificialIntelligence",
+            "#MachineLearning"
+        ]
+    },
+    {
+        "day": "Wednesday",
+        "type": "thread",
+        "topic": "Python Learning",
+        "text": "🐍 5 essential Python tricks every beginner should master—#1 list comprehensions, #2 f‑strings, #3 lambda functions, #4 itertools, #5 virtual environments. Swipe for code snippets!",
+        "hashtags": [
+            "#Python",
+            "#Coding",
+            "#LearnToCode"
+        ]
+    },
+    {
+        "day": "Thursday",
+        "type": "carousel",
+        "topic": "Drone Technology",
+        "text": "Explore the latest drone breakthroughs: 1️⃣ Longer flight times, 2️⃣ AI‑driven obstacle avoidance, 3️⃣ Swarm coordination. Swipe to see each innovation in action! 🚁",
+        "hashtags": [
+            "#Drones",
+            "#DroneTech",
+            "#Aviation"
+        ]
+    },
+    {
+        "day": "Friday",
+        "type": "story",
+        "topic": "Space Exploration",
+        "text": "Did you know? The James Webb Telescope can see galaxies formed just 400 million years after the Big Bang. 🌌✨ #SpaceFacts",
+        "hashtags": [
+            "#Space",
+            "#Astronomy",
+            "#Exploration"
+        ]
+    },
+    {
+        "day": "Saturday",
+        "type": "infographic",
+        "topic": "Automation",
+        "text": "Infographic: How automation is reshaping industries—from manufacturing to finance—boosting efficiency by up to 30%. 📈",
+        "hashtags": [
+            "#Automation",
+            "#Industry4_0",
+            "#Productivity"
+        ]
+    },
+    {
+        "day": "Sunday",
+        "type": "quote",
+        "topic": "Future Innovation",
+        "text": "“The best way to predict the future is to invent it.” – Alan Kay. What will you create this week? 🚀",
+        "hashtags": [
+            "#Innovation",
+            "#FutureTech",
+            "#Inspiration"
+        ]
+    }
+]
