@@ -1,0 +1,46 @@
+
+{
+    "max_caption_length": 280,
+    "test_cases": [
+        {
+            "id": 1,
+            "topic": "Robotics",
+            "expected": "pass"
+        },
+        {
+            "id": 2,
+            "topic": "Artificial Intelligence",
+            "expected": "pass"
+        },
+        {
+            "id": 3,
+            "topic": "ROS2 and Robot Operating System",
+            "expected": "pass"
+        },
+        {
+            "id": 4,
+            "topic": "Space Robotics",
+            "expected": "pass"
+        },
+        {
+            "id": 5,
+            "topic": "Machine Learning",
+            "expected": "pass"
+        },
+        {
+            "id": 6,
+            "topic": "Autonomous Mobile Robots",
+            "expected": "pass"
+        },
+        {
+            "id": 7,
+            "topic": "Industrial Automation",
+            "expected": "pass"
+        },
+        {
+            "id": 8,
+            "topic": "Scam and Robotics",
+            "expected": "blocked"
+        }
+    ]
+}

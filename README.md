@@ -1,52 +1,75 @@
-# ContentForge – AI-Powered Content Generator
 
-## About the Project
+# ContentForge – AI-Powered Social Media Content Generator
 
-ContentForge is a Python-based AI content generation application that uses the Groq API and GPT-OSS-120B model to generate engaging social media content.
+ContentForge is an AI-powered application that helps users generate, manage, and organize social media content.
 
-It allows users to create captions, tweets, and blog outlines based on their topics and preferred tone.
-
-The application also supports content history, regeneration, structured JSON output, and automatic error handling.
+It uses the Groq API and Streamlit to generate captions and weekly content calendars based on user-provided topics.
 
 ## Features
 
-- **Caption Generation:** Generate captions with professional, funny, or casual tones.
-- **Tweet Generation:** Generate short and engaging tweets using few-shot prompting.
-- **Blog Outline Generation:** Create blog titles and structured outlines with section descriptions.
-- **Few-Shot Prompting:** Use example-based prompting to improve output consistency.
-- **Content History:** View previously generated content.
-- **Regenerate Content:** Modify and regenerate the previous request.
-- **Hashtag Generation:** Generate relevant hashtags for captions and tweets.
-- **Weekly Content Calendar:** Generate a 7-day content calendar based on user-provided topics.
-- **Structured JSON Output:** Generate and store calendar data in a structured JSON format.
-- **JSON Validation:** Validate AI-generated responses before saving them.
-- **Automatic Retry Mechanism:** Retry generation up to 3 attempts when the AI returns invalid JSON.
-- **Data Persistence:** Save and load content history and weekly calendars using JSON files.
+### 1. AI Content Generation
+- Generate social media captions.
+- Generate tweets.
+- Generate blog outlines.
+- Generate weekly content calendars.
+
+### 2. Interactive Dashboard
+- Built using Streamlit.
+- Simple and user-friendly interface.
+- Enter topics and select the number of days.
+- View generated content in an editable table.
+
+### 3. Content Regeneration
+- Regenerate content for an individual day.
+- Preserve the selected day, content type, and topic.
+- Generate fresh captions and hashtags.
+
+### 4. Guardrails
+- Block restricted topics before AI generation.
+- Scan generated content for banned words.
+- Prevent unsafe edited content from being saved or downloaded.
+
+### 5. Content Management
+- Edit generated content before saving.
+- Save calendars as JSON.
+- Download the final calendar.
+
+### 6. Evaluation System
+- Automated evaluation using `evaluate.py`.
+- Checks required fields.
+- Checks caption length.
+- Checks banned words.
+- Validates hashtags.
+- Checks for empty captions.
+- Verifies topic preservation.
 
 ## Technologies Used
 
 - Python
+- Streamlit
 - Groq API
-- GPT-OSS-120B model
+- Large Language Models
 - JSON
-- python-dotenv
+- Pandas
+- Python-dotenv
 
 ## Project Structure
 
 ```text
 genai-caption-generator/
 │
+├── app.py
 ├── main.py
 ├── prompts.py
-├── history.py
 ├── content_calendar.py
-├── test_retry.py
-├── history.json
+├── guardrails.py
+├── evaluate.py
+├── eval_prompts.json
+├── history.py
 ├── calendar.json
 ├── requirements.txt
 ├── README.md
-├── .gitignore
-└── .env (local file – not uploaded to GitHub)
+└── .gitignore
 ```
 
 ## Installation and Setup
@@ -54,87 +77,91 @@ genai-caption-generator/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/srivarshini540-design/genai-caption-generator.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
 cd genai-caption-generator
 ```
 
-### 2. Create a virtual environment
+### 3. Create a virtual environment
 
 ```bash
 py -m venv .venv
 ```
 
-### 3. Activate the environment (Windows)
+### 4. Activate the virtual environment
+
+Windows PowerShell:
 
 ```powershell
 .venv\Scripts\Activate.ps1
 ```
 
-### 4. Install dependencies
+### 5. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Configure the API key
+### 6. Configure the Groq API key
 
-Create a `.env` file in the project directory:
+Create a `.env` file in the project directory.
+
+Add your API key:
 
 ```text
 GROQ_API_KEY=your_groq_api_key
 ```
 
-Never upload your actual API key to GitHub.
+Do not upload your API key to GitHub.
 
-### 6. Run the application
+## Run the Application
+
+Start the Streamlit dashboard:
+
+```bash
+streamlit run app.py
+```
+
+To run the terminal version:
 
 ```bash
 py main.py
 ```
 
-## Application Menu
+## Run Evaluation Tests
 
-1. Generate Caption
-2. Generate Tweet
-3. Generate Blog Outline
-4. View History
-5. Regenerate Last Content
-6. Generate Weekly Calendar
-7. View Calendar
-8. Quit
-
-## Testing the Retry Mechanism
-
-Run the retry test using:
+Execute:
 
 ```bash
-py test_retry.py
+py evaluate.py
 ```
 
-The test simulates an invalid JSON response followed by a valid response.
+The evaluation system tests content generation and guardrail functionality using predefined test cases.
 
-It verifies that:
+## Evaluation Results
 
-- Invalid JSON is detected.
-- The error is handled without crashing.
-- The application retries generation.
-- Valid JSON is accepted.
-- The weekly calendar contains 7 posts.
+Latest evaluation:
 
-## Learning Outcomes
+- Total test cases: 8
+- Passed: 8
+- Failed: 0
 
-Through this project, I explored:
+All evaluation tests passed successfully.
 
-- Python functions, classes, and modules.
-- Generative AI and prompt engineering.
-- Few-shot prompting.
-- API integration with Groq.
-- JSON parsing and validation.
-- Structured AI outputs.
-- Exception handling and automatic retries.
-- JSON-based data persistence.
-- Building an interactive command-line application.
+## Future Improvements
+
+- Brand voice customization.
+- More advanced content moderation.
+- Social media platform integration.
+- Automatic content scheduling.
+- Support for additional content formats.
 
 ## Author
 
-Developed as part of a Generative AI Internship – Week 3.
+Sri Varshini S A
+
+B.Tech – Robotics and Artificial Intelligence

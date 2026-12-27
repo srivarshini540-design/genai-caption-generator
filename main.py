@@ -1,22 +1,25 @@
-
 import os
-from dotenv import load_dotenv
+
 from groq import Groq
-from history import ContentHistory
+from dotenv import load_dotenv
+
 import prompts
 import content_calendar
+from history import ContentHistory
 
-# Load API key
+# Load environment variables
 load_dotenv()
 
+# Initialize Groq client
 api_key = os.getenv("GROQ_API_KEY")
 
 if not api_key:
     print("API key not found! Check your .env file.")
     exit()
 
-# Initialize Groq client and history
 client = Groq(api_key=api_key)
+
+# Initialize history
 content_history = ContentHistory()
 
 # Store the last successful request

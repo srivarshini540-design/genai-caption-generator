@@ -2,78 +2,78 @@
     {
         "day": "Monday",
         "type": "caption",
-        "topic": "Robotics",
-        "text": "From assembly lines to home assistants, robots are redefining how we live and work. 🤖✨",
+        "topic": "AI",
+        "text": "From assembly lines to space stations, robots are rewriting the rulebook of what's possible. 🚀🤖",
         "hashtags": [
             "#Robotics",
-            "#TechInnovation",
-            "#Future"
+            "#FutureTech",
+            "#Innovation"
         ]
     },
     {
         "day": "Tuesday",
-        "type": "video",
-        "topic": "Artificial Intelligence",
-        "text": "Watch our 60‑second explainer on how AI is powering personalized medicine and smarter cities. 🌐🧠",
+        "type": "carousel",
+        "topic": "GenAI",
+        "text": "Explore how generative AI is crafting art, music, and code—unlocking creativity beyond human limits.",
         "hashtags": [
-            "#AI",
-            "#ArtificialIntelligence",
+            "#GenAI",
+            "#CreativeAI",
             "#MachineLearning"
         ]
     },
     {
         "day": "Wednesday",
-        "type": "thread",
-        "topic": "Python Learning",
-        "text": "🐍 5 essential Python tricks every beginner should master—#1 list comprehensions, #2 f‑strings, #3 lambda functions, #4 itertools, #5 virtual environments. Swipe for code snippets!",
+        "type": "video",
+        "topic": "Autonomous robot",
+        "text": "Watch our autonomous robot navigate a busy warehouse in real time—precision meets efficiency!",
         "hashtags": [
-            "#Python",
-            "#Coding",
-            "#LearnToCode"
+            "#AutonomousRobot",
+            "#Automation",
+            "#Logistics"
         ]
     },
     {
         "day": "Thursday",
-        "type": "carousel",
-        "topic": "Drone Technology",
-        "text": "Explore the latest drone breakthroughs: 1️⃣ Longer flight times, 2️⃣ AI‑driven obstacle avoidance, 3️⃣ Swarm coordination. Swipe to see each innovation in action! 🚁",
+        "type": "story",
+        "topic": "Robotics",
+        "text": "Behind the scenes: Meet the engineers shaping the next generation of collaborative robots.",
         "hashtags": [
-            "#Drones",
-            "#DroneTech",
-            "#Aviation"
+            "#Robotics",
+            "#Engineering",
+            "#TeamSpotlight"
         ]
     },
     {
         "day": "Friday",
-        "type": "story",
-        "topic": "Space Exploration",
-        "text": "Did you know? The James Webb Telescope can see galaxies formed just 400 million years after the Big Bang. 🌌✨ #SpaceFacts",
+        "type": "infographic",
+        "topic": "GenAI",
+        "text": "Did you know? GenAI can reduce content creation time by up to 70%—see the stats in our new infographic.",
         "hashtags": [
-            "#Space",
-            "#Astronomy",
-            "#Exploration"
+            "#GenAI",
+            "#DataScience",
+            "#Productivity"
         ]
     },
     {
         "day": "Saturday",
-        "type": "infographic",
-        "topic": "Automation",
-        "text": "Infographic: How automation is reshaping industries—from manufacturing to finance—boosting efficiency by up to 30%. 📈",
+        "type": "live",
+        "topic": "Autonomous robot",
+        "text": "Join us live as we test an autonomous robot in a real-world rescue scenario—ask your questions in chat!",
         "hashtags": [
-            "#Automation",
-            "#Industry4_0",
-            "#Productivity"
+            "#AutonomousRobot",
+            "#LiveDemo",
+            "#RescueTech"
         ]
     },
     {
         "day": "Sunday",
         "type": "quote",
-        "topic": "Future Innovation",
-        "text": "“The best way to predict the future is to invent it.” – Alan Kay. What will you create this week? 🚀",
+        "topic": "Robotics",
+        "text": "\"The best way to predict the future is to build it.\" – Visionary thoughts on robotics.",
         "hashtags": [
-            "#Innovation",
-            "#FutureTech",
-            "#Inspiration"
+            "#Robotics",
+            "#Inspiration",
+            "#Future"
         ]
     }
 ]
